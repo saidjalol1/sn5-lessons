@@ -3,7 +3,7 @@ from handlers import start, movies, button_handler
 from telegram.ext import CallbackQueryHandler
 
 # Updater , Telegram bot server ga ulanadi va xabarlarni qabul qiladi
-updater = Updater('8539901626:AAEU1h7ThRqDb1E4am0kPid_ZzdSjEppwUo', use_context=True)
+updater = Updater('Token', use_context=True)
 
 # Dispatcher , xabarlarni qabul qiladi va tegishli handlerga yuboradi
 dp = updater.dispatcher
